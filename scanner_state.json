@@ -311,7 +311,9 @@
     "302574669": {
       "title": "Corsica Display White 4 ft. x 6 ft. Area Rug",
       "url": "https://www.homedepot.com/p/Carpet-Art-Deco-Corsica-Display-White-4-ft-x-6-ft-Area-Rug-RGAC060843/302574669",
-      "last_seen": "2026-11-29T18:36:08.181095+00:00"
+      "last_seen": "2026-11-29T18:36:08.181095+00:00",
+      "last_price": 0.1,
+      "last_checked": "2026-12-03T12:26:03.210835+00:00"
     },
     "302575271": {
       "title": "Trattoria Display Multi 4 ft. x 6 ft. Area Rug",
@@ -592,7 +594,9 @@
     "300951230": {
       "title": "Jumbo Round FSC 100% Pencil",
       "url": "https://www.homedepot.com/p/The-Home-Depot-Jumbo-Round-FSC-100-Pencil-10228/300951230",
-      "last_seen": "2026-12-02T07:42:25.609035+00:00"
+      "last_seen": "2026-12-02T07:42:25.609035+00:00",
+      "last_price": 0.42,
+      "last_checked": "2026-12-03T12:25:36.023431+00:00"
     },
     "336572127": {
       "title": "Jumbo Round Carpenter Pencil",
@@ -775,17 +779,23 @@
     "300349826": {
       "title": "18-Watt White Integrated LED Ceiling Flush Mount",
       "url": "https://www.homedepot.com/p/Hampton-Bay-18-Watt-White-Integrated-LED-Ceiling-Flush-Mount-JAL8011L-WHT-D/300349826",
-      "last_seen": "2026-12-02T07:42:32.520707+00:00"
+      "last_seen": "2026-12-02T07:42:32.520707+00:00",
+      "last_price": null,
+      "last_checked": "2026-12-03T12:23:37.361826+00:00"
     },
     "301336816": {
       "title": "4-Light Chrome Semi-Flushmount Light",
       "url": "https://www.homedepot.com/p/Easylite-4-Light-Chrome-Semi-Flushmount-Light-29436-DIS/301336816",
-      "last_seen": "2026-12-02T07:42:32.520710+00:00"
+      "last_seen": "2026-12-02T07:42:32.520710+00:00",
+      "last_price": null,
+      "last_checked": "2026-12-03T12:25:42.384518+00:00"
     },
     "301646742": {
       "title": "3 ft. 4-Light Brushed Nickel Integrated LED Industrial Fixed Track Lighting Kit Bar",
       "url": "https://www.homedepot.com/p/Alsy-3-ft-4-Light-Brushed-Nickel-Integrated-LED-Industrial-Fixed-Track-Lighting-Kit-Bar-D20555-000/301646742",
-      "last_seen": "2026-12-02T07:42:32.520712+00:00"
+      "last_seen": "2026-12-02T07:42:32.520712+00:00",
+      "last_price": null,
+      "last_checked": "2026-12-03T12:25:47.942248+00:00"
     },
     "205810841": {
       "title": "DISPLAY 1-Light Chrome Convertible Semi-Flushmount Convertible Pendant with Opal Glass",
@@ -826,7 +836,9 @@
     "301646748": {
       "title": "3 ft. 4-Light Chrome Fixed Track Lighting Kit Bar",
       "url": "https://www.homedepot.com/p/Alsy-3-ft-4-Light-Chrome-Fixed-Track-Lighting-Kit-Bar-D20556-000/301646748",
-      "last_seen": "2026-12-02T07:42:32.520724+00:00"
+      "last_seen": "2026-12-02T07:42:32.520724+00:00",
+      "last_price": null,
+      "last_checked": "2026-12-03T12:25:50.141653+00:00"
     },
     "206303820": {
       "title": "Maria Theresa 6-Light Chrome and Red Acrylic Chandelier",
@@ -838,7 +850,9 @@
     "301646735": {
       "title": "4 ft. 5-Light Brushed Nickel Integrated LED Fixed Track Lighting Kit Bar",
       "url": "https://www.homedepot.com/p/Alsy-4-ft-5-Light-Brushed-Nickel-Integrated-LED-Fixed-Track-Lighting-Kit-Bar-D20554-000/301646735",
-      "last_seen": "2026-12-02T07:42:32.520729+00:00"
+      "last_seen": "2026-12-02T07:42:32.520729+00:00",
+      "last_price": null,
+      "last_checked": "2026-12-03T12:25:45.790396+00:00"
     },
     "204647886": {
       "title": "1/4 in.-20 Zinc Plated Hex Nut",
@@ -1021,12 +1035,16 @@
     "300512211": {
       "title": "Sunflower Velvet Queen AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Sunflower-Velvet-Queen-AM-Seed-6010/300512211",
-      "last_seen": "2026-11-27T19:23:48.792181+00:00"
+      "last_seen": "2026-11-27T19:23:48.792181+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:15.099722+00:00"
     },
     "300512363": {
       "title": "Pea Little Marvel AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Pea-Little-Marvel-AM-Seed-6025/300512363",
-      "last_seen": "2026-11-27T19:23:48.792185+00:00"
+      "last_seen": "2026-11-27T19:23:48.792185+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:26.661897+00:00"
     },
     "308485376": {
       "title": "Morning Glory Scarlett O'Hara AM Seed",
@@ -1036,22 +1054,30 @@
     "300512467": {
       "title": "Tomato Roma AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Tomato-Roma-AM-Seed-6034/300512467",
-      "last_seen": "2026-11-27T19:23:48.792196+00:00"
+      "last_seen": "2026-11-27T19:23:48.792196+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:38.268728+00:00"
     },
     "300512474": {
       "title": "Turnip Purple Top White Globe AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Turnip-Purple-Top-White-Globe-AM-Seed-6035/300512474",
-      "last_seen": "2026-11-27T19:23:48.792203+00:00"
+      "last_seen": "2026-11-27T19:23:48.792203+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:45.065092+00:00"
     },
     "300512195": {
       "title": "Sunflower Teddy Bear AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Sunflower-Teddy-Bear-AM-Seed-6009/300512195",
-      "last_seen": "2026-11-27T19:23:48.792193+00:00"
+      "last_seen": "2026-11-27T19:23:48.792193+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:11.940876+00:00"
     },
     "300510802": {
       "title": "Dianthus Baby Doll AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Dianthus-Baby-Doll-AM-Seed-6001/300510802",
-      "last_seen": "2026-11-27T19:23:48.792209+00:00"
+      "last_seen": "2026-11-27T19:23:48.792209+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:23:51.380242+00:00"
     },
     "308485394": {
       "title": "Perennial Mix AM Seed",
@@ -1066,22 +1092,30 @@
     "300512458": {
       "title": "Tomato Homestead AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Tomato-Homestead-AM-Seed-6033/300512458",
-      "last_seen": "2026-11-27T19:23:48.792232+00:00"
+      "last_seen": "2026-11-27T19:23:48.792232+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:36.076403+00:00"
     },
     "300512167": {
       "title": "Sunflower Evening Sun",
       "url": "https://www.homedepot.com/p/American-Seed-Sunflower-Evening-Sun-6008/300512167",
-      "last_seen": "2026-11-27T19:23:48.792229+00:00"
+      "last_seen": "2026-11-27T19:23:48.792229+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:06.056037+00:00"
     },
     "300512451": {
       "title": "Corn Sweet Golden Queen AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Corn-Sweet-Golden-Queen-AM-Seed-6032/300512451",
-      "last_seen": "2026-11-27T19:23:48.792226+00:00"
+      "last_seen": "2026-11-27T19:23:48.792226+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:33.940182+00:00"
     },
     "300512345": {
       "title": "Lettuce Prizehead AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Lettuce-Prizehead-AM-Seed-6023/300512345",
-      "last_seen": "2026-11-27T19:23:48.792220+00:00"
+      "last_seen": "2026-11-27T19:23:48.792220+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:24.533009+00:00"
     },
     "308485881": {
       "title": "Radish Sparkler White Tip AM Seed",
@@ -1096,7 +1130,9 @@
     "300512488": {
       "title": "American Premium Flower Seed",
       "url": "https://www.homedepot.com/p/American-Seed-American-Premium-Flower-Seed-6037/300512488",
-      "last_seen": "2026-11-27T19:23:48.792239+00:00"
+      "last_seen": "2026-11-27T19:23:48.792239+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:49.816121+00:00"
     },
     "308486005": {
       "title": "Watermelon Charleston Gray AM Seed",
@@ -1108,7 +1144,7 @@
       "url": "https://www.homedepot.com/p/American-Seed-Pepper-Jalapeno-Mild-AM-Seed-6027/300512419",
       "last_seen": "2026-11-16T20:07:54.620470+00:00",
       "last_price": 0.5,
-      "last_checked": "2026-11-23T21:57:37.617808+00:00"
+      "last_checked": "2026-12-03T12:24:31.786476+00:00"
     },
     "308485821": {
       "title": "Bean Cherokee Wax AM Seed",
@@ -1129,7 +1165,7 @@
       "url": "https://www.homedepot.com/p/60-in-Rudolph-3D-LED-Bumble-20340-THD/301695234",
       "last_seen": "2026-11-17T19:00:10.583375+00:00",
       "last_price": null,
-      "last_checked": "2026-11-24T20:34:15.633003+00:00"
+      "last_checked": "2026-12-03T12:25:56.456566+00:00"
     },
     "321300822": {
       "title": "RDC Spring 22 Fountain Carton G",
@@ -1139,12 +1175,16 @@
     "300512218": {
       "title": "Zinnia Classic Mix AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Zinnia-Classic-Mix-AM-Seed-6011/300512218",
-      "last_seen": "2026-11-27T19:23:48.792244+00:00"
+      "last_seen": "2026-11-27T19:23:48.792244+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:24:18.672047+00:00"
     },
     "300512109": {
       "title": "Gourd Birdhouse AM Seed",
       "url": "https://www.homedepot.com/p/American-Seed-Gourd-Birdhouse-AM-Seed-6003/300512109",
-      "last_seen": "2026-11-27T19:23:48.792248+00:00"
+      "last_seen": "2026-11-27T19:23:48.792248+00:00",
+      "last_price": 0.5,
+      "last_checked": "2026-12-03T12:23:57.397827+00:00"
     },
     "342827701": {
       "title": "0.75 qt. Nano Tough Tote in Clear with Yellow Lid",
@@ -1161,107 +1201,79 @@
     "312695238": {
       "title": "IDMTEST-PRO PLUMBER TRACKING SKU",
       "url": "https://www.homedepot.com/p/Pro-Test-Item-IDMTEST-PRO-PLUMBER-TRACKING-SKU-IDMPMTEST-01202020-PRO/312695238",
-      "last_seen": "2026-11-24T20:33:13.777719+00:00",
-      "last_price": 0.01,
-      "last_checked": "2026-11-25T19:52:50.649247+00:00"
+      "last_seen": "2026-12-03T12:23:07.280767+00:00"
     },
     "335786156": {
       "title": "1-1/2 in. x 1-1/2 in. Rubber Square Cut Slip Joint Washer, 100 Pieces",
       "url": "https://www.homedepot.com/p/JONES-STEPHENS-1-1-2-in-x-1-1-2-in-Rubber-Square-Cut-Slip-Joint-Washer-100-Pieces-T79150/335786156",
-      "last_seen": "2026-11-24T20:33:13.777757+00:00",
-      "last_price": 0.32,
-      "last_checked": "2026-11-27T19:25:53.045995+00:00"
+      "last_seen": "2026-12-03T12:23:07.280804+00:00"
     },
     "335786067": {
       "title": "1-1/4\" x 1-1/4\" Rubber Square Cut Slip Joint Washer, 100 pcs.",
       "url": "https://www.homedepot.com/p/JONES-STEPHENS-1-1-4-x-1-1-4-Rubber-Square-Cut-Slip-Joint-Washer-100-pcs-T79125/335786067",
-      "last_seen": "2026-11-24T20:33:13.777761+00:00",
-      "last_price": 0.32,
-      "last_checked": "2026-11-27T19:25:46.483946+00:00"
+      "last_seen": "2026-12-03T12:23:07.280808+00:00"
     },
     "302640616": {
       "title": "19/64 in. O.D. x 1.57 in. Exposed Screw Assist Bar Wood Screw in Chrome (6 per pack)",
       "url": "https://www.homedepot.com/p/Glacier-Bay-19-64-in-O-D-x-1-57-in-Exposed-Screw-Assist-Bar-Wood-Screw-in-Chrome-6-per-pack-RP90148/302640616",
-      "last_seen": "2026-11-24T20:33:13.777764+00:00",
-      "last_price": 0.39,
-      "last_checked": "2026-11-24T20:34:51.096658+00:00"
+      "last_seen": "2026-12-03T12:23:07.280812+00:00"
     },
     "304568808": {
       "title": "5 in. Plastic Spacer Washer",
       "url": "https://www.homedepot.com/p/Zurn-5-in-Plastic-Spacer-Washer-59436001/304568808",
-      "last_seen": "2026-11-24T20:33:13.777766+00:00",
-      "last_price": 0.48,
-      "last_checked": "2026-11-25T19:50:29.423948+00:00"
+      "last_seen": "2026-12-03T12:23:07.280815+00:00"
     },
     "313729788": {
       "title": "Handle Gasket for Exposed Manual Flush Valve",
       "url": "https://www.homedepot.com/p/Zurn-Handle-Gasket-for-Exposed-Manual-Flush-Valve-P6000-M10/313729788",
-      "last_seen": "2026-11-24T20:33:13.777769+00:00",
-      "last_price": 0.51,
-      "last_checked": "2026-11-26T19:27:59.734331+00:00"
+      "last_seen": "2026-12-03T12:23:07.280819+00:00"
     },
     "303434702": {
       "title": "1-1/4 in. Copper 2-Hole Pipe Hanger Strap",
       "url": "https://www.homedepot.com/p/Oatey-1-1-4-in-Copper-2-Hole-Pipe-Hanger-Strap-33577/303434702",
-      "last_seen": "2026-11-24T20:33:13.777771+00:00",
-      "last_price": 0.51,
-      "last_checked": "2026-11-24T20:35:08.883762+00:00"
+      "last_seen": "2026-12-03T12:23:07.280827+00:00"
     },
     "300813901": {
       "title": "1/2 in. Barb Insert Blue Twister Polypropylene Coupling Fitting",
       "url": "https://www.homedepot.com/p/Apollo-1-2-in-Barb-Insert-Blue-Twister-Polypropylene-Coupling-Fitting-ABTC12/300813901",
-      "last_seen": "2026-11-24T20:33:13.777777+00:00",
+      "last_seen": "2026-12-03T12:23:07.280831+00:00",
       "last_price": 0.52,
-      "last_checked": "2026-11-24T20:33:44.498376+00:00"
+      "last_checked": "2026-12-03T12:25:13.345742+00:00"
     },
     "303434709": {
       "title": "1 in. Copper 2-Hole Pipe Hanger Strap",
       "url": "https://www.homedepot.com/p/Oatey-1-in-Copper-2-Hole-Pipe-Hanger-Strap-33518/303434709",
-      "last_seen": "2026-11-24T20:33:13.777782+00:00",
-      "last_price": 0.52,
-      "last_checked": "2026-11-24T20:35:11.900674+00:00"
+      "last_seen": "2026-12-03T12:23:07.280838+00:00"
     },
     "335786143": {
       "title": "2 in. x 2 in. Rubber Square Cut Slip Joint Washer, 100 Pieces",
       "url": "https://www.homedepot.com/p/JONES-STEPHENS-2-in-x-2-in-Rubber-Square-Cut-Slip-Joint-Washer-100-Pieces-T79200/335786143",
-      "last_seen": "2026-11-24T20:33:13.777785+00:00",
-      "last_price": 0.55,
-      "last_checked": "2026-11-27T19:25:50.458707+00:00"
+      "last_seen": "2026-12-03T12:23:07.280841+00:00"
     },
     "300823610": {
       "title": "1/2 in. Barb Insert Blue Twister Polypropylene x MNPT Adapter Fitting",
       "url": "https://www.homedepot.com/p/Apollo-1-2-in-Barb-Insert-Blue-Twister-Polypropylene-x-MNPT-Adapter-Fitting-ABTMA12/300823610",
-      "last_seen": "2026-11-24T20:33:13.777788+00:00",
-      "last_price": 0.56,
-      "last_checked": "2026-11-24T20:33:55.782968+00:00"
+      "last_seen": "2026-12-03T12:23:07.280844+00:00"
     },
     "100346972": {
       "title": "3/4 in. x 1/2 in. CPVC-CTS Slip x Slip Reducer Coupling Fitting",
       "url": "https://www.homedepot.com/p/NIBCO-3-4-in-x-1-2-in-CPVC-CTS-Slip-x-Slip-Reducer-Coupling-Fitting-C4701R3412/100346972",
-      "last_seen": "2026-11-24T20:33:13.777790+00:00",
-      "last_price": 0.57,
-      "last_checked": "2026-11-28T18:03:36.051487+00:00"
+      "last_seen": "2026-12-03T12:23:07.280847+00:00"
     },
     "100027843": {
       "title": "1/2 in. CPVC-CTS Slip x Slip Coupling Fitting",
       "url": "https://www.homedepot.com/p/1-2-in-CPVC-CTS-Slip-x-Slip-Coupling-Fitting-C470112/100027843",
-      "last_seen": "2026-11-24T20:33:13.777792+00:00",
-      "last_price": 0.57,
-      "last_checked": "2026-11-28T18:02:29.668962+00:00"
+      "last_seen": "2026-12-03T12:23:07.280850+00:00"
     },
     "100345137": {
       "title": "1/2 in. CPVC-CTS 90-Degree Spigot x Slip Street Elbow Fitting",
       "url": "https://www.homedepot.com/p/NIBCO-1-2-in-CPVC-CTS-90-Degree-Spigot-x-Slip-Street-Elbow-Fitting-C4707212/100345137",
-      "last_seen": "2026-11-24T20:33:13.777794+00:00",
-      "last_price": 0.58,
-      "last_checked": "2026-11-28T18:03:26.433516+00:00"
+      "last_seen": "2026-12-03T12:23:07.280852+00:00"
     },
     "335704145": {
       "title": "2.50 in. x 2.50 in. Steel Flange",
       "url": "https://www.homedepot.com/p/JONES-STEPHENS-2-50-in-x-2-50-in-Steel-Flange-E01050/335704145",
-      "last_seen": "2026-11-24T20:33:13.777797+00:00",
-      "last_price": 0.6,
-      "last_checked": "2026-11-27T19:25:42.107866+00:00"
+      "last_seen": "2026-12-03T12:23:07.280855+00:00"
     },
     "316930328": {
       "title": "1/2 in. x Close Galvanized Steel Nipple",
@@ -1273,56 +1285,48 @@
     "300823605": {
       "title": "3/4 in. Barb Insert Blue Twister Polypropylene x MNPT Adapter Fitting",
       "url": "https://www.homedepot.com/p/Apollo-3-4-in-Barb-Insert-Blue-Twister-Polypropylene-x-MNPT-Adapter-Fitting-ABTMA34/300823605",
-      "last_seen": "2026-11-24T20:33:13.777801+00:00",
+      "last_seen": "2026-12-03T12:23:07.280857+00:00",
       "last_price": 0.64,
-      "last_checked": "2026-11-24T20:33:47.712879+00:00"
+      "last_checked": "2026-12-03T12:25:16.047606+00:00"
     },
     "300309823": {
       "title": "Fiber Washer for Flush Valves",
       "url": "https://www.homedepot.com/p/Zurn-Fiber-Washer-for-Flush-Valves-P6000-H26/300309823",
-      "last_seen": "2026-11-24T20:33:13.777803+00:00"
+      "last_seen": "2026-12-03T12:23:07.280860+00:00",
+      "last_price": 0.65,
+      "last_checked": "2026-12-03T12:23:32.052170+00:00"
     },
     "100015035": {
       "title": "1/2 in. CPVC-CTS Slip Cap Fitting",
       "url": "https://www.homedepot.com/p/NIBCO-1-2-in-CPVC-CTS-Slip-Cap-Fitting-C471712/100015035",
-      "last_seen": "2026-11-24T20:33:13.777805+00:00",
-      "last_price": 0.67,
-      "last_checked": "2026-11-28T18:02:19.875873+00:00"
+      "last_seen": "2026-12-03T12:23:07.280863+00:00"
     },
     "100137732": {
       "title": "2 in. ABS Pipe Test Cap with Knockout",
       "url": "https://www.homedepot.com/p/Oatey-2-in-ABS-Pipe-Test-Cap-with-Knockout-39101D/100137732",
-      "last_seen": "2026-11-24T20:33:13.777807+00:00",
-      "last_price": 0.67,
-      "last_checked": "2026-11-28T18:03:06.401083+00:00"
+      "last_seen": "2026-12-03T12:23:07.280866+00:00"
     },
     "203811383": {
       "title": "3/4 in. PVC Schedule 40 S x S Coupling",
       "url": "https://www.homedepot.com/p/Charlotte-Pipe-3-4-in-PVC-Schedule-40-S-x-S-Coupling-PVC021000800HD/203811383",
-      "last_seen": "2026-11-24T20:33:13.777809+00:00",
-      "last_price": 0.72,
-      "last_checked": "2026-11-30T23:13:15.767134+00:00"
+      "last_seen": "2026-12-03T12:23:07.280869+00:00"
     },
     "100132303": {
       "title": "1-1/2 in. ABS Pipe Test Cap with Knockout",
       "url": "https://www.homedepot.com/p/Oatey-1-1-2-in-ABS-Pipe-Test-Cap-with-Knockout-39100D/100132303",
-      "last_seen": "2026-11-24T20:33:13.777811+00:00",
-      "last_price": 0.72,
-      "last_checked": "2026-11-28T18:02:56.475697+00:00"
+      "last_seen": "2026-12-03T12:23:07.280871+00:00"
     },
     "300700342": {
       "title": "1/2 in. Blu-Lock 3X x 1/2 in. MPT Elbow",
       "url": "https://www.homedepot.com/p/Orbit-1-2-in-Blu-Lock-3X-x-1-2-in-MPT-Elbow-31970H/300700342",
-      "last_seen": "2026-11-24T20:33:13.777813+00:00",
+      "last_seen": "2026-12-03T12:23:07.280875+00:00",
       "last_price": 0.77,
-      "last_checked": "2026-11-24T20:33:38.561415+00:00"
+      "last_checked": "2026-12-03T12:24:59.742582+00:00"
     },
     "100346346": {
       "title": "3/4 in. x 1/2 in. CPVC-CTS 90° Slip x Slip Reducing Elbow Fitting",
       "url": "https://www.homedepot.com/p/NIBCO-3-4-in-x-1-2-in-CPVC-CTS-90-Slip-x-Slip-Reducing-Elbow-Fitting-U4707R3412/100346346",
-      "last_seen": "2026-11-24T20:33:13.777815+00:00",
-      "last_price": 0.78,
-      "last_checked": "2026-11-28T18:03:32.763367+00:00"
+      "last_seen": "2026-12-03T12:23:07.280890+00:00"
     },
     "204725217": {
       "title": "(By-the-Foot) 20/2 Twisted CU Bell Wire",
@@ -1523,10 +1527,15 @@
       "title": "6 ft. Tape Measure",
       "url": "https://www.homedepot.com/p/Anvil-6-ft-Tape-Measure-92174/341977240",
       "last_seen": "2026-12-02T07:42:25.609091+00:00"
+    },
+    "100344922": {
+      "title": "1/2 in. x 1/2 in. Chlorinated Poly Vinyl Chloride (CPVC-CTS) Slip x Slip 90° Elbow Fitting",
+      "url": "https://www.homedepot.com/p/NIBCO-1-2-in-x-1-2-in-Chlorinated-Poly-Vinyl-Chloride-CPVC-CTS-Slip-x-Slip-90-Elbow-Fitting-C470712/100344922",
+      "last_seen": "2026-12-03T12:23:07.280899+00:00"
     }
   },
   "alerted": [
     "312695238"
   ],
-  "cursor": 118
+  "cursor": 148
 }
