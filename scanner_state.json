@@ -51,8 +51,8 @@
     "311102891": {
       "title": "Original watchlist item",
       "url": "",
-      "last_price": 389,
-      "last_checked": "2026-11-25T19:52:31.598519+00:00"
+      "last_price": 389.99,
+      "last_checked": "2026-12-05T18:43:44.830650+00:00"
     },
     "303962823": {
       "title": "Original watchlist item",
@@ -218,7 +218,9 @@
     "316235410": {
       "title": "Small Moving, Shipping, Storage Box with Handles",
       "url": "https://www.homedepot.com/p/The-Home-Depot-Small-Moving-Shipping-Storage-Box-with-Handles-SBX/316235410",
-      "last_seen": "2026-11-28T18:01:46.567184+00:00"
+      "last_seen": "2026-11-28T18:01:46.567184+00:00",
+      "last_price": 1.98,
+      "last_checked": "2026-12-05T18:46:24.556412+00:00"
     },
     "338034784": {
       "title": "5 in. x 6 in. Black Steel Shelf Bracket",
@@ -351,7 +353,9 @@
     "312481833": {
       "title": "Nero Marquina 3 in. x 6 in. Glass Subway Wall Tile (0.12 sq. ft./Each)",
       "url": "https://www.homedepot.com/p/MSI-Nero-Marquina-3-in-x-6-in-Glass-Subway-Wall-Tile-0-12-sq-ft-Each-GL-T-NERMAR36/312481833",
-      "last_seen": "2026-11-29T18:36:08.181167+00:00"
+      "last_seen": "2026-11-29T18:36:08.181167+00:00",
+      "last_price": 1.76,
+      "last_checked": "2026-12-05T18:44:05.554889+00:00"
     },
     "302603027": {
       "title": "Restore Bright White 1 in. x 6 in. Glazed Ceramic Quarter Round Trim Tile (1.8 sq. ft./each)",
@@ -442,12 +446,16 @@
     "314380950": {
       "title": "Domino Gray Quarter Round Molding 0.6 in. x 12 in. Glossy Ceramic Wall Tile (1 lin. ft.)",
       "url": "https://www.homedepot.com/p/MSI-Domino-Gray-Quarter-Round-Molding-0-6-in-x-12-in-Glossy-Ceramic-Wall-Tile-1-lin-ft-NHDGRAY-6X12QTR/314380950",
-      "last_seen": "2026-11-29T18:36:08.181233+00:00"
+      "last_seen": "2026-11-29T18:36:08.181233+00:00",
+      "last_price": 3.47,
+      "last_checked": "2026-12-05T18:45:51.909318+00:00"
     },
     "311331589": {
       "title": "Thinset Grout Removal Tool with 4-Marked Tips",
       "url": "https://www.homedepot.com/p/QEP-Thinset-Grout-Removal-Tool-with-4-Marked-Tips-62963/311331589",
-      "last_seen": "2026-11-29T18:36:08.181236+00:00"
+      "last_seen": "2026-11-29T18:36:08.181236+00:00",
+      "last_price": 3.97,
+      "last_checked": "2026-12-05T18:43:47.285306+00:00"
     },
     "310863812": {
       "title": "3/16 in. Hard Tile Spacers for Traditional or Leave-In Installation (200-Pack)",
@@ -546,7 +554,9 @@
     "312593050": {
       "title": "1/8 in. x 3 in. Carbide Tipped Masonry Percussion Drill Bit",
       "url": "https://www.homedepot.com/p/Avanti-Pro-1-8-in-x-3-in-Carbide-Tipped-Masonry-Percussion-Drill-Bit-PMAPC1010/312593050",
-      "last_seen": "2026-11-30T23:12:37.307981+00:00"
+      "last_seen": "2026-11-30T23:12:37.307981+00:00",
+      "last_price": 3.97,
+      "last_checked": "2026-12-05T18:44:08.593665+00:00"
     },
     "202831024": {
       "title": "4-1/2 in. x 1/16 in. x 7/8 in. Thin Kerf Masonry Cutting Disc",
@@ -875,156 +885,114 @@
     "204647886": {
       "title": "1/4 in.-20 Zinc Plated Hex Nut",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-Zinc-Plated-Hex-Nut-801736/204647886",
-      "last_seen": "2026-11-26T19:27:37.675469+00:00",
-      "last_price": 0.15,
-      "last_checked": "2026-12-02T07:42:46.357917+00:00"
+      "last_seen": "2026-12-05T18:41:58.386712+00:00"
     },
     "321056183": {
       "title": "1/4 in. x 1-1/4 in. Black Exterior Hex Head Lag Screw",
       "url": "https://www.homedepot.com/p/DECKMATE-1-4-in-x-1-1-4-in-Black-Exterior-Hex-Head-Lag-Screw-868366/321056183",
-      "last_seen": "2026-11-26T19:27:37.675499+00:00",
-      "last_price": 0.16,
-      "last_checked": "2026-11-26T19:29:21.215073+00:00"
+      "last_seen": "2026-12-05T18:41:58.386734+00:00"
     },
     "204647888": {
       "title": "5/16 in.-18 Zinc Plated Hex Nut",
       "url": "https://www.homedepot.com/p/Everbilt-5-16-in-18-Zinc-Plated-Hex-Nut-801746/204647888",
-      "last_seen": "2026-11-26T19:27:37.675504+00:00",
-      "last_price": 0.17,
-      "last_checked": "2026-12-02T07:42:50.524195+00:00"
+      "last_seen": "2026-12-05T18:41:58.386739+00:00"
     },
     "204647973": {
       "title": "1/4 in. x 1-1/4 in. Hex Galvanized Lag Screw",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Hex-Galvanized-Lag-Screw-806206/204647973",
-      "last_seen": "2026-11-26T19:27:37.675507+00:00",
-      "last_price": 0.19,
-      "last_checked": "2026-12-02T07:43:02.139980+00:00"
+      "last_seen": "2026-12-05T18:41:58.386743+00:00"
     },
     "204633288": {
       "title": "1/4 in.-20 x 3/4 in. Zinc Plated Hex Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-3-4-in-Zinc-Plated-Hex-Bolt-800586/204633288",
-      "last_seen": "2026-11-26T19:27:37.675510+00:00",
-      "last_price": 0.2,
-      "last_checked": "2026-11-30T23:14:35.321425+00:00"
+      "last_seen": "2026-12-05T18:41:58.386746+00:00"
     },
     "100114169": {
       "title": "5 in. x 4-Gauge 40-penny Bright Steel Smooth Shank Non-Collated Common Nails 50 lb. Box",
       "url": "https://www.homedepot.com/p/Grip-Rite-5-in-x-4-Gauge-40-penny-Bright-Steel-Smooth-Shank-Non-Collated-Common-Nails-50-lb-Box-40CE/100114169",
-      "last_seen": "2026-11-26T19:27:37.675513+00:00",
-      "last_price": 0.22,
-      "last_checked": "2026-11-28T18:02:38.970660+00:00"
+      "last_seen": "2026-12-05T18:41:58.386750+00:00"
     },
     "204633241": {
       "title": "1/4 in.-20 x 1 in. Zinc Plated Hex Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-1-in-Zinc-Plated-Hex-Bolt-800596/204633241",
-      "last_seen": "2026-11-26T19:27:37.675515+00:00",
-      "last_price": 0.23,
-      "last_checked": "2026-11-30T23:14:25.902080+00:00"
+      "last_seen": "2026-12-05T18:41:58.386753+00:00"
     },
     "204632767": {
       "title": "1/4 in. x 1-1/4 in. Zinc-Plated Fender Washer",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Zinc-Plated-Fender-Washer-804796/204632767",
-      "last_seen": "2026-11-26T19:27:37.675522+00:00",
-      "last_price": 0.23,
-      "last_checked": "2026-11-30T23:14:04.185142+00:00"
+      "last_seen": "2026-12-05T18:41:58.386756+00:00"
     },
     "204647890": {
       "title": "3/8 in.-16 Zinc Plated Hex Nut",
       "url": "https://www.homedepot.com/p/Everbilt-3-8-in-16-Zinc-Plated-Hex-Nut-801756/204647890",
-      "last_seen": "2026-11-26T19:27:37.675527+00:00",
-      "last_price": 0.23,
-      "last_checked": "2026-12-02T07:42:59.181213+00:00"
+      "last_seen": "2026-12-05T18:41:58.386759+00:00"
     },
     "317954073": {
       "title": "1/4 in. -20 Black Deck Bolt Exterior Hex Nut",
       "url": "https://www.homedepot.com/p/DECKMATE-1-4-in-20-Black-Deck-Bolt-Exterior-Hex-Nut-815006/317954073",
-      "last_seen": "2026-11-26T19:27:37.675532+00:00",
+      "last_seen": "2026-12-05T18:41:58.386762+00:00",
       "last_price": 0.24,
-      "last_checked": "2026-11-26T19:29:04.065895+00:00"
+      "last_checked": "2026-12-05T18:46:43.927593+00:00"
     },
     "204633607": {
       "title": "1/4 in.-20 x 1 in. Zinc Plated Carriage Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-1-in-Zinc-Plated-Carriage-Bolt-800016/204633607",
-      "last_seen": "2026-11-26T19:27:37.675535+00:00",
-      "last_price": 0.24,
-      "last_checked": "2026-11-30T23:14:40.489255+00:00"
+      "last_seen": "2026-12-05T18:41:58.386765+00:00"
     },
     "204633118": {
       "title": "5/16 in. Zinc Flat Washer",
       "url": "https://www.homedepot.com/p/5-16-in-Zinc-Flat-Washer-804576/204633118",
-      "last_seen": "2026-11-26T19:27:37.675541+00:00",
-      "last_price": 0.25,
-      "last_checked": "2026-11-30T23:14:19.429173+00:00"
+      "last_seen": "2026-12-05T18:41:58.386772+00:00"
     },
     "100120505": {
       "title": "6 in x 2-Gauge 60-penny Bright Steel Smooth Shank Common Nails 1 Each",
       "url": "https://www.homedepot.com/p/Grip-Rite-6-in-x-2-Gauge-60-penny-Bright-Steel-Smooth-Shank-Common-Nails-1-Each-60CE/100120505",
-      "last_seen": "2026-11-26T19:27:37.675538+00:00",
-      "last_price": 0.25,
-      "last_checked": "2026-11-28T18:02:46.789939+00:00"
+      "last_seen": "2026-12-05T18:41:58.386768+00:00"
     },
     "317954391": {
       "title": "1/4 in. Black Deck Bolt Exterior Flat Washer",
       "url": "https://www.homedepot.com/p/DECKMATE-1-4-in-Black-Deck-Bolt-Exterior-Flat-Washer-814846/317954391",
-      "last_seen": "2026-11-26T19:27:37.675544+00:00",
-      "last_price": 0.25,
-      "last_checked": "2026-11-26T19:29:07.111148+00:00"
+      "last_seen": "2026-12-05T18:41:58.386774+00:00"
     },
     "204632768": {
       "title": "3/16 in. x 1-1/4 in. Zinc-Plated Fender Washer",
       "url": "https://www.homedepot.com/p/Everbilt-3-16-in-x-1-1-4-in-Zinc-Plated-Fender-Washer-804786/204632768",
-      "last_seen": "2026-11-26T19:27:37.675546+00:00",
-      "last_price": 0.26,
-      "last_checked": "2026-11-30T23:14:12.254669+00:00"
+      "last_seen": "2026-12-05T18:41:58.386777+00:00"
     },
     "204647880": {
       "title": "5/16 in. Zinc Plated Lock Washer",
       "url": "https://www.homedepot.com/p/Everbilt-5-16-in-Zinc-Plated-Lock-Washer-804846/204647880",
-      "last_seen": "2026-11-26T19:27:37.675548+00:00",
-      "last_price": 0.28,
-      "last_checked": "2026-12-02T07:42:43.623206+00:00"
+      "last_seen": "2026-12-05T18:41:58.386780+00:00"
     },
     "204633085": {
       "title": "1/4 in. Galvanized Flat Washer",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-Galvanized-Flat-Washer-804096/204633085",
-      "last_seen": "2026-11-26T19:27:37.675551+00:00",
-      "last_price": 0.28,
-      "last_checked": "2026-11-30T23:14:16.061945+00:00"
+      "last_seen": "2026-12-05T18:41:58.386783+00:00"
     },
     "204645530": {
       "title": "5/16 in.-18 x 3/4 in. Zinc Plated Hex Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-5-16-in-18-x-3-4-in-Zinc-Plated-Hex-Bolt-800706/204645530",
-      "last_seen": "2026-11-26T19:27:37.675553+00:00",
-      "last_price": 0.29,
-      "last_checked": "2026-11-30T23:14:55.749995+00:00"
+      "last_seen": "2026-12-05T18:41:58.386787+00:00"
     },
     "204633611": {
       "title": "1/4 in.-20 x 1-1/2 in. Zinc Plated Carriage Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-1-1-2-in-Zinc-Plated-Carriage-Bolt-800026/204633611",
-      "last_seen": "2026-11-26T19:27:37.675556+00:00",
-      "last_price": 0.31,
-      "last_checked": "2026-11-30T23:14:48.055645+00:00"
+      "last_seen": "2026-12-05T18:41:58.386789+00:00"
     },
     "204633255": {
       "title": "1/4 in.-20 x 1-1/2 in. Zinc Plated Hex Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-1-1-2-in-Zinc-Plated-Hex-Bolt-800606/204633255",
-      "last_seen": "2026-11-26T19:27:37.675558+00:00",
-      "last_price": 0.31,
-      "last_checked": "2026-11-30T23:14:32.101057+00:00"
+      "last_seen": "2026-12-05T18:41:58.386793+00:00"
     },
     "329671940": {
       "title": "60D 6 in. Timber Tie Nails Hot Dipped Galvanized Each",
       "url": "https://www.homedepot.com/p/Everbilt-60D-6-in-Timber-Tie-Nails-Hot-Dipped-Galvanized-Each-816326/329671940",
-      "last_seen": "2026-11-26T19:27:37.675564+00:00",
-      "last_price": 0.33,
-      "last_checked": "2026-11-27T19:24:47.379563+00:00"
+      "last_seen": "2026-12-05T18:41:58.386799+00:00"
     },
     "319874913": {
       "title": "60D 6 in. Timber Tie Nails Hot Dipped Galvanized Each",
       "url": "https://www.homedepot.com/p/Everbilt-60D-6-in-Timber-Tie-Nails-Hot-Dipped-Galvanized-Each-816326/319874913",
-      "last_seen": "2026-11-26T19:27:37.675567+00:00",
-      "last_price": 0.33,
-      "last_checked": "2026-11-26T19:29:12.609131+00:00"
+      "last_seen": "2026-12-05T18:41:58.386802+00:00"
     },
     "303480208": {
       "title": "Chrome Ratchet Tie-Down Strap 16 ft. x 1.25 in. 1,000 lbs. (2-Pack)",
@@ -1036,9 +1004,7 @@
     "308035566": {
       "title": "Key Kiosk Bag",
       "url": "https://www.homedepot.com/p/Key-Kiosk-Bag-989473/308035566",
-      "last_seen": "2026-11-26T19:27:37.675570+00:00",
-      "last_price": null,
-      "last_checked": "2026-12-04T18:54:49.514209+00:00"
+      "last_seen": "2026-12-05T18:41:58.386805+00:00"
     },
     "321995081": {
       "title": "4 in. W x 1 in. H Clear Medium-Duty Plastic Plant Saucer",
@@ -1169,7 +1135,7 @@
       "url": "https://www.homedepot.com/p/Watermelon-Charleston-Gray-AM-Seed-7812/308486005",
       "last_seen": "2026-11-27T19:23:48.792242+00:00",
       "last_price": 0.5,
-      "last_checked": "2026-12-04T18:55:22.026118+00:00"
+      "last_checked": "2026-12-05T18:42:03.555530+00:00"
     },
     "300512419": {
       "title": "Pepper Jalapeno Mild AM Seed",
@@ -1190,7 +1156,7 @@
       "url": "https://www.homedepot.com/p/Haute-Decor-4-Count-Silver-Prime-Stakes-PST04001/317317653",
       "last_seen": "2026-11-17T19:00:10.583372+00:00",
       "last_price": 14.98,
-      "last_checked": "2026-11-26T19:28:58.691085+00:00"
+      "last_checked": "2026-12-05T18:46:35.886967+00:00"
     },
     "301695234": {
       "title": "60 in. Rudolph 3D LED Bumble",
@@ -1233,7 +1199,9 @@
     "312695238": {
       "title": "IDMTEST-PRO PLUMBER TRACKING SKU",
       "url": "https://www.homedepot.com/p/Pro-Test-Item-IDMTEST-PRO-PLUMBER-TRACKING-SKU-IDMPMTEST-01202020-PRO/312695238",
-      "last_seen": "2026-12-03T12:23:07.280767+00:00"
+      "last_seen": "2026-12-03T12:23:07.280767+00:00",
+      "last_price": 0.01,
+      "last_checked": "2026-12-05T18:44:12.878235+00:00"
     },
     "335786156": {
       "title": "1-1/2 in. x 1-1/2 in. Rubber Square Cut Slip Joint Washer, 100 Pieces",
@@ -1318,7 +1286,7 @@
       "url": "https://www.homedepot.com/p/STZ-1-2-in-x-Close-Galvanized-Steel-Nipple-PDG-N12XCL/316930328",
       "last_seen": "2026-11-24T20:33:13.777799+00:00",
       "last_price": 0.61,
-      "last_checked": "2026-11-26T19:28:55.616932+00:00"
+      "last_checked": "2026-12-05T18:46:28.462185+00:00"
     },
     "300823605": {
       "title": "3/4 in. Barb Insert Blue Twister Polypropylene x MNPT Adapter Fitting",
@@ -1369,87 +1337,87 @@
     "204725217": {
       "title": "(By-the-Foot) 20/2 Twisted CU Bell Wire",
       "url": "https://www.homedepot.com/p/Southwire-By-the-Foot-20-2-Twisted-CU-Bell-Wire-56750099/204725217",
-      "last_seen": "2026-12-04T18:51:04.627053+00:00"
+      "last_seen": "2026-12-05T18:41:49.953637+00:00"
     },
     "202043499": {
       "title": "1/2 in. Schedule 40-Standard Center Stop PVC Coupling",
       "url": "https://www.homedepot.com/p/Cantex-1-2-in-Schedule-40-Standard-Center-Stop-PVC-Coupling-R6141623/202043499",
-      "last_seen": "2026-12-04T18:51:04.627086+00:00"
+      "last_seen": "2026-12-05T18:41:49.953667+00:00"
     },
     "100404043": {
       "title": "1/2 in. Electrical PVC Female Adapter (E942D-30-HD)",
       "url": "https://www.homedepot.com/p/Carlon-1-2-in-Electrical-PVC-Female-Adapter-E942D-30-HD-E942D-30-HD/100404043",
-      "last_seen": "2026-12-04T18:51:04.627091+00:00"
+      "last_seen": "2026-12-05T18:41:49.953672+00:00"
     },
     "100404040": {
       "title": "3/4 in. Electrical PVC Standard Coupling (E940E-100-HD)",
       "url": "https://www.homedepot.com/p/Carlon-3-4-in-Electrical-PVC-Standard-Coupling-E940E-100-HD-E940E-100-HD/100404040",
-      "last_seen": "2026-12-04T18:51:04.627095+00:00"
+      "last_seen": "2026-12-05T18:41:49.953676+00:00"
     },
     "100404041": {
       "title": "1/2 in. Electrical PVC Male Adapter (E943D-125-HD)",
       "url": "https://www.homedepot.com/p/Carlon-1-2-in-Electrical-PVC-Male-Adapter-E943D-125-HD-E943D-125-HD/100404041",
-      "last_seen": "2026-12-04T18:51:04.627099+00:00"
+      "last_seen": "2026-12-05T18:41:49.953679+00:00"
     },
     "202043513": {
       "title": ".5 in. PVC Female Adapter Conduit Fitting for Cantex PVC Conduits",
       "url": "https://www.homedepot.com/p/Cantex-5-in-PVC-Female-Adapter-Conduit-Fitting-for-Cantex-PVC-Conduits-R5140043/202043513",
-      "last_seen": "2026-12-04T18:51:04.627122+00:00"
+      "last_seen": "2026-12-05T18:41:49.953699+00:00"
     },
     "202303522": {
       "title": "3/4 in. Coupling",
       "url": "https://www.homedepot.com/p/Cantex-3-4-in-Coupling-R6141624/202303522",
-      "last_seen": "2026-12-04T18:51:04.627126+00:00"
+      "last_seen": "2026-12-05T18:41:49.953703+00:00"
     },
     "100404042": {
       "title": "3/4 in. Electrical PVC Male Adapter (E943E-125-HD)",
       "url": "https://www.homedepot.com/p/Carlon-3-4-in-Electrical-PVC-Male-Adapter-E943E-125-HD-E943E-125-HD/100404042",
-      "last_seen": "2026-12-04T18:51:04.627103+00:00"
+      "last_seen": "2026-12-05T18:41:49.953682+00:00"
     },
     "100129144": {
       "title": "1 in. Rigid 1-Hole Conduit Strap",
       "url": "https://www.homedepot.com/p/Halex-1-in-Rigid-1-Hole-Conduit-Strap-96113/100129144",
-      "last_seen": "2026-12-04T18:51:04.627111+00:00"
+      "last_seen": "2026-12-05T18:41:49.953686+00:00"
     },
     "100162984": {
       "title": "1/2 in. Electrical Metallic Tube (EMT) Insulating Bushing (4-Pack)",
       "url": "https://www.homedepot.com/p/1-2-in-Electrical-Metallic-Tube-EMT-Insulating-Bushing-4-Pack-27501/100162984",
-      "last_seen": "2026-12-04T18:51:04.627116+00:00"
+      "last_seen": "2026-12-05T18:41:49.953693+00:00"
     },
     "100404044": {
       "title": "3/4 in. Electrical PVC Female Adapter (E942E-20-HD)",
       "url": "https://www.homedepot.com/p/Carlon-3-4-in-Electrical-PVC-Female-Adapter-E942E-20-HD-E942E-20-HD/100404044",
-      "last_seen": "2026-12-04T18:51:04.627129+00:00"
+      "last_seen": "2026-12-05T18:41:49.953706+00:00"
     },
     "202043509": {
       "title": ". 5 in. PVC Male Terminal Adapter Conduit Fitting for PVC Conduits",
       "url": "https://www.homedepot.com/p/Cantex-5-in-PVC-Male-Terminal-Adapter-Conduit-Fitting-for-PVC-Conduits-R5140103/202043509",
-      "last_seen": "2026-12-04T18:51:04.627132+00:00"
+      "last_seen": "2026-12-05T18:41:49.953710+00:00"
     },
     "100158247": {
       "title": "1-1/2 in. - 1 in. Rigid Conduit-Reducing Washer",
       "url": "https://www.homedepot.com/p/Halex-1-1-2-in-1-in-Rigid-Conduit-Reducing-Washer-68510/100158247",
-      "last_seen": "2026-12-04T18:51:04.627136+00:00"
+      "last_seen": "2026-12-05T18:41:49.953713+00:00"
     },
     "202043511": {
       "title": ".75 in. PVC Male Terminal Adapter Conduit Fitting for Cantex PVC Conduits",
       "url": "https://www.homedepot.com/p/Cantex-75-in-PVC-Male-Terminal-Adapter-Conduit-Fitting-for-Cantex-PVC-Conduits-R5140104/202043511",
-      "last_seen": "2026-12-04T18:51:04.627139+00:00"
+      "last_seen": "2026-12-05T18:41:49.953716+00:00"
     },
     "202043515": {
       "title": ".75 in. PVC Female Adapter Conduit Fitting for Cantex PVC Conduits",
       "url": "https://www.homedepot.com/p/Cantex-75-in-PVC-Female-Adapter-Conduit-Fitting-for-Cantex-PVC-Conduits-R5140044/202043515",
-      "last_seen": "2026-12-04T18:51:04.627147+00:00"
+      "last_seen": "2026-12-05T18:41:49.953724+00:00"
     },
     "100141141": {
       "title": "1-1/2 in. x 2-1/2 in. Conduit Zinc-Plated Steel Nail Plate (1-pack)",
       "url": "https://www.homedepot.com/p/Halex-1-1-2-in-x-2-1-2-in-Conduit-Zinc-Plated-Steel-Nail-Plate-1-pack-62800/100141141",
-      "last_seen": "2026-12-04T18:51:04.627142+00:00"
+      "last_seen": "2026-12-05T18:41:49.953718+00:00"
     },
     "100403996": {
       "title": "1 in. Electrical PVC Standard Coupling (E940F-24-HD)",
       "url": "https://www.homedepot.com/p/Carlon-1-in-Electrical-PVC-Standard-Coupling-E940F-24-HD-E940F-24-HD/100403996",
-      "last_seen": "2026-12-04T18:51:04.627145+00:00"
+      "last_seen": "2026-12-05T18:41:49.953721+00:00"
     },
     "100036991": {
       "title": "1-Gang White Decora/Rocker Plastic Standard Wall Plate (1-Pack) 80401-W",
@@ -1459,41 +1427,37 @@
     "100014221": {
       "title": "1-Gang White Toggle Plastic Standard Wall Plate (1-Pack) 88001-W",
       "url": "https://www.homedepot.com/p/Leviton-1-Gang-White-Toggle-Plastic-Standard-Wall-Plate-1-Pack-88001-W-R52-88001-00W/100014221",
-      "last_seen": "2026-11-24T20:33:18.486357+00:00",
-      "last_price": 1.1,
-      "last_checked": "2026-11-28T18:02:05.494103+00:00"
+      "last_seen": "2026-12-05T18:41:49.953732+00:00"
     },
     "100356827": {
       "title": "1-Gang Ivory Duplex Outlet/Receptacle Plastic Standard Wall Plate (1-Pack) 86003-I",
       "url": "https://www.homedepot.com/p/Leviton-1-Gang-Ivory-Duplex-Outlet-Receptacle-Plastic-Standard-Wall-Plate-1-Pack-86003-I-R51-86003-00I/100356827",
-      "last_seen": "2026-12-04T18:51:04.627161+00:00"
+      "last_seen": "2026-12-05T18:41:49.953738+00:00"
     },
     "100025171": {
       "title": "1-Gang White Duplex Outlet/Receptacle Plastic Standard Wall Plate (1-Pack) 88003-W",
       "url": "https://www.homedepot.com/p/Leviton-1-Gang-White-Duplex-Outlet-Receptacle-Plastic-Standard-Wall-Plate-1-Pack-88003-W-R52-88003-00W/100025171",
-      "last_seen": "2026-12-04T18:51:04.627158+00:00"
+      "last_seen": "2026-12-05T18:41:49.953735+00:00"
     },
     "202059793": {
       "title": "1-Gang Light Almond Duplex Outlet/Receptacle Plastic Standard Wall Plate (1-Pack) 78003-T",
       "url": "https://www.homedepot.com/p/Leviton-1-Gang-Light-Almond-Duplex-Outlet-Receptacle-Plastic-Standard-Wall-Plate-1-Pack-78003-T-R56-78003-00T/202059793",
-      "last_seen": "2026-12-04T18:51:04.627164+00:00"
+      "last_seen": "2026-12-05T18:41:49.953741+00:00"
     },
     "100356837": {
       "title": "1-Gang White Blank Plate Plastic Standard Wall Plate (1-Pack) 88014-W",
       "url": "https://www.homedepot.com/p/Leviton-1-Gang-White-Blank-Plate-Plastic-Standard-Wall-Plate-1-Pack-88014-W-R52-88014-00W/100356837",
-      "last_seen": "2026-12-04T18:51:04.627168+00:00"
+      "last_seen": "2026-12-05T18:41:49.953747+00:00"
     },
     "202059792": {
       "title": "1-Gang Light Almond Blank Plate Plastic Standard Wall Plate (1-Pack) 78014-T",
       "url": "https://www.homedepot.com/p/Leviton-1-Gang-Light-Almond-Blank-Plate-Plastic-Standard-Wall-Plate-1-Pack-78014-T-R56-78014-00T/202059792",
-      "last_seen": "2026-12-04T18:51:04.627170+00:00"
+      "last_seen": "2026-12-05T18:41:49.953744+00:00"
     },
     "204645592": {
       "title": "1/4 in. x 1 in. Hex Zinc Plated Lag Screw",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-x-1-in-Hex-Zinc-Plated-Lag-Screw-801326/204645592",
-      "last_seen": "2026-11-26T19:27:37.675562+00:00",
-      "last_price": 0.32,
-      "last_checked": "2026-12-02T07:42:36.626208+00:00"
+      "last_seen": "2026-12-05T18:41:58.386796+00:00"
     },
     "203362694": {
       "title": "Rotary Tool Carbon Motor Brushes (for 100,200,275,285,300,395,595, and 6000) (Type 4,5, 6)",
@@ -1531,10 +1495,15 @@
       "title": "1-Gang Light Almond Toggle Plastic Standard Wall Plate (1-Pack) 78001-T",
       "url": "https://www.homedepot.com/p/Leviton-1-Gang-Light-Almond-Toggle-Plastic-Standard-Wall-Plate-1-Pack-78001-T-R56-78001-00T/202059788",
       "last_seen": "2026-12-04T18:51:04.627154+00:00"
+    },
+    "100669048": {
+      "title": "1-Gang Light Almond Decora/Rocker Plastic Standard Wall Plate (1-Pack) 80401-T",
+      "url": "https://www.homedepot.com/p/Leviton-1-Gang-Light-Almond-Decora-Rocker-Plastic-Standard-Wall-Plate-1-Pack-80401-T-R59-80401-00T/100669048",
+      "last_seen": "2026-12-05T18:41:49.953728+00:00"
     }
   },
   "alerted": [
     "312695238"
   ],
-  "cursor": 178
+  "cursor": 208
 }
