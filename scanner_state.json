@@ -122,25 +122,25 @@
       "title": "Original watchlist item",
       "url": "",
       "last_price": 349.99,
-      "last_checked": "2026-12-06T18:40:29.158363+00:00"
+      "last_checked": "2026-12-16T19:51:03.157141+00:00"
     },
     "333905173": {
       "title": "Original watchlist item",
       "url": "",
       "last_price": 229.99,
-      "last_checked": "2026-12-06T18:40:21.804419+00:00"
+      "last_checked": "2026-12-16T19:51:00.641918+00:00"
     },
     "336161494": {
       "title": "Original watchlist item",
       "url": "",
       "last_price": 29.88,
-      "last_checked": "2026-12-07T23:41:16.292845+00:00"
+      "last_checked": "2026-12-16T19:51:15.398968+00:00"
     },
     "333291024": {
       "title": "Original watchlist item",
       "url": "",
-      "last_price": 237.49,
-      "last_checked": "2026-12-06T18:40:03.686320+00:00"
+      "last_price": 249.99,
+      "last_checked": "2026-12-16T19:50:53.321279+00:00"
     },
     "330588184": {
       "title": "Original watchlist item",
@@ -183,7 +183,9 @@
     "333759468": {
       "title": "Extra Small Moving, Shipping, Storage Box",
       "url": "https://www.homedepot.com/p/The-Home-Depot-Extra-Small-Moving-Shipping-Storage-Box-XSBOX2025/333759468",
-      "last_seen": "2026-12-08T21:49:58.985874+00:00"
+      "last_seen": "2026-12-08T21:49:58.985874+00:00",
+      "last_price": 1.38,
+      "last_checked": "2026-12-16T19:50:55.799424+00:00"
     },
     "100584150": {
       "title": "5 lb. 5mm Clear Plastic Shelf Support Pegs (8-pack)",
@@ -623,14 +625,14 @@
       "url": "https://www.homedepot.com/p/DEWALT-MAXFIT-ULTRA-3-1-2-in-Phillips-3-Steel-Screwdriving-Bit-DWAF3PH3-1H/328115916",
       "last_seen": "2026-12-10T00:41:28.932932+00:00",
       "last_price": 4.47,
-      "last_checked": "2026-12-16T04:42:26.233270+00:00"
+      "last_checked": "2026-12-16T19:50:29.719850+00:00"
     },
     "328086329": {
       "title": "MAXFIT ULTRA 1 in. T25 Steel Screwdriving Bits (2-Pack)",
       "url": "https://www.homedepot.com/p/DEWALT-MAXFIT-ULTRA-1-in-T25-Steel-Screwdriving-Bits-2-Pack-DWAF1TX25-2H/328086329",
       "last_seen": "2026-11-10T17:34:53.989424+00:00",
       "last_price": 4.47,
-      "last_checked": "2026-12-16T04:42:22.910731+00:00"
+      "last_checked": "2026-12-16T19:50:27.200964+00:00"
     },
     "204352695": {
       "title": "8 oz. Chalk in Orange",
@@ -656,12 +658,14 @@
       "url": "https://www.homedepot.com/p/DEWALT-MAXFIT-ULTRA-1-in-T20-Steel-Screwdriving-Bits-2-Pack-DWAF1TX20-2H/328116520",
       "last_seen": "2026-12-10T00:41:28.932934+00:00",
       "last_price": 4.47,
-      "last_checked": "2026-12-16T04:42:29.490357+00:00"
+      "last_checked": "2026-12-16T19:50:34.831510+00:00"
     },
     "336572128": {
       "title": "Oversized Carpenter Pencil",
       "url": "https://www.homedepot.com/p/The-Home-Depot-Oversized-Carpenter-Pencil-10241/336572128",
-      "last_seen": "2026-12-12T03:06:16.082637+00:00"
+      "last_seen": "2026-12-12T03:06:16.082637+00:00",
+      "last_price": 0.2,
+      "last_checked": "2026-12-16T19:51:19.412136+00:00"
     },
     "300951230": {
       "title": "Jumbo Round FSC 100% Pencil",
@@ -673,7 +677,9 @@
     "336572127": {
       "title": "Jumbo Round Carpenter Pencil",
       "url": "https://www.homedepot.com/p/The-Home-Depot-Jumbo-Round-Carpenter-Pencil-10242/336572127",
-      "last_seen": "2026-12-12T03:06:16.082675+00:00"
+      "last_seen": "2026-12-12T03:06:16.082675+00:00",
+      "last_price": 0.42,
+      "last_checked": "2026-12-16T19:51:17.398706+00:00"
     },
     "202797237": {
       "title": "1-13/32 in. Pin for 3/4 in. Drive Impact Socket",
@@ -707,7 +713,9 @@
     "336630044": {
       "title": "Red Lead Carpenter Pencil",
       "url": "https://www.homedepot.com/p/The-Home-Depot-Red-Lead-Carpenter-Pencil-10243/336630044",
-      "last_seen": "2026-12-12T03:06:16.082694+00:00"
+      "last_seen": "2026-12-12T03:06:16.082694+00:00",
+      "last_price": 0.97,
+      "last_checked": "2026-12-16T19:51:21.378478+00:00"
     },
     "342573264": {
       "title": "Mini 6 ft. SAE Tape Measure",
@@ -799,7 +807,7 @@
       "url": "https://www.homedepot.com/p/BOTU-Matte-Black-Rubber-Cap-Replacement-13431106010200/329534353",
       "last_seen": "2026-12-13T01:53:54.564930+00:00",
       "last_price": 0.84,
-      "last_checked": "2026-12-16T04:42:39.256580+00:00"
+      "last_checked": "2026-12-16T19:50:45.915491+00:00"
     },
     "202650141": {
       "title": "5 in. Recessed Lighting Air Tight Gasket",
@@ -818,7 +826,7 @@
       "url": "https://www.homedepot.com/p/BOTU-Matte-Black-Ceiling-Fan-Parts-Bag-13431106003500/329534330",
       "last_seen": "2026-12-13T01:53:54.564975+00:00",
       "last_price": 1.43,
-      "last_checked": "2026-12-16T04:42:35.263896+00:00"
+      "last_checked": "2026-12-16T19:50:43.066497+00:00"
     },
     "306536237": {
       "title": "Vivid LED 6 in. Black Connector Cord",
@@ -862,7 +870,7 @@
     "300049412": {
       "title": "Dusk to Dawn Integrated Outdoor LED Wall Pack",
       "url": "https://www.homedepot.com/p/Lithonia-Lighting-Dusk-to-Dawn-Integrated-Outdoor-LED-Wall-Pack-OVWP-LED-40K-120-PE-BZ-DISPLAY/300049412",
-      "last_seen": "2026-12-13T01:53:54.565003+00:00"
+      "last_seen": "2026-12-16T19:50:01.817788+00:00"
     },
     "300349826": {
       "title": "18-Watt White Integrated LED Ceiling Flush Mount",
@@ -901,7 +909,7 @@
     "204456802": {
       "title": "Display 3-Light Oil-Rubbed Bronze Vanity Light",
       "url": "https://www.homedepot.com/p/Hampton-Bay-Display-3-Light-Oil-Rubbed-Bronze-Vanity-Light-EFH1393M-ORB/204456802",
-      "last_seen": "2026-12-13T01:53:54.565010+00:00"
+      "last_seen": "2026-12-16T19:50:01.817785+00:00"
     },
     "205810843": {
       "title": "DISPLAY 3-Light Glass Flushmount",
@@ -935,116 +943,114 @@
     "204647886": {
       "title": "1/4 in.-20 Zinc Plated Hex Nut",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-Zinc-Plated-Hex-Nut-801736/204647886",
-      "last_seen": "2026-12-16T04:41:11.550260+00:00"
+      "last_seen": "2026-12-16T19:49:55.892995+00:00"
     },
     "321056183": {
       "title": "1/4 in. x 1-1/4 in. Black Exterior Hex Head Lag Screw",
       "url": "https://www.homedepot.com/p/DECKMATE-1-4-in-x-1-1-4-in-Black-Exterior-Hex-Head-Lag-Screw-868366/321056183",
-      "last_seen": "2026-12-16T04:41:11.550295+00:00",
-      "last_price": 0.16,
-      "last_checked": "2026-12-16T04:41:21.338402+00:00"
+      "last_seen": "2026-12-16T19:50:01.817681+00:00"
     },
     "204647888": {
       "title": "5/16 in.-18 Zinc Plated Hex Nut",
       "url": "https://www.homedepot.com/p/Everbilt-5-16-in-18-Zinc-Plated-Hex-Nut-801746/204647888",
-      "last_seen": "2026-12-16T04:41:11.550299+00:00"
+      "last_seen": "2026-12-16T19:49:55.893033+00:00"
     },
     "204647973": {
       "title": "1/4 in. x 1-1/4 in. Hex Galvanized Lag Screw",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Hex-Galvanized-Lag-Screw-806206/204647973",
-      "last_seen": "2026-12-16T04:41:11.550301+00:00"
+      "last_seen": "2026-12-16T19:49:55.893036+00:00"
     },
     "204633288": {
       "title": "1/4 in.-20 x 3/4 in. Zinc Plated Hex Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-3-4-in-Zinc-Plated-Hex-Bolt-800586/204633288",
-      "last_seen": "2026-12-16T04:41:11.550304+00:00"
+      "last_seen": "2026-12-16T19:49:55.893040+00:00"
     },
     "100114169": {
-      "title": "5 in. x 4-Gauge 40-penny Bright Steel Smooth Shank Non-Collated Common Nails 50 lb. Box",
-      "url": "https://www.homedepot.com/p/Grip-Rite-5-in-x-4-Gauge-40-penny-Bright-Steel-Smooth-Shank-Non-Collated-Common-Nails-50-lb-Box-40CE/100114169",
-      "last_seen": "2026-12-16T04:41:11.550306+00:00"
+      "title": "5 in. x 4-Gauge 40-Penny Bright Steel Smooth Shank Non-Collated Common Nails (1-Each)",
+      "url": "https://www.homedepot.com/p/Grip-Rite-5-in-x-4-Gauge-40-Penny-Bright-Steel-Smooth-Shank-Non-Collated-Common-Nails-1-Each-40CE/100114169",
+      "last_seen": "2026-12-16T19:49:55.893044+00:00"
     },
     "204633241": {
       "title": "1/4 in.-20 x 1 in. Zinc Plated Hex Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-1-in-Zinc-Plated-Hex-Bolt-800596/204633241",
-      "last_seen": "2026-12-16T04:41:11.550308+00:00"
+      "last_seen": "2026-12-16T19:49:55.893047+00:00"
     },
     "204632767": {
       "title": "1/4 in. x 1-1/4 in. Zinc-Plated Fender Washer",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Zinc-Plated-Fender-Washer-804796/204632767",
-      "last_seen": "2026-12-16T04:41:11.550320+00:00"
+      "last_seen": "2026-12-16T19:49:55.893064+00:00"
     },
     "204647890": {
       "title": "3/8 in.-16 Zinc Plated Hex Nut",
       "url": "https://www.homedepot.com/p/Everbilt-3-8-in-16-Zinc-Plated-Hex-Nut-801756/204647890",
-      "last_seen": "2026-12-16T04:41:11.550314+00:00"
+      "last_seen": "2026-12-16T19:49:55.893056+00:00"
     },
     "317954073": {
       "title": "1/4 in. -20 Black Deck Bolt Exterior Hex Nut",
       "url": "https://www.homedepot.com/p/DECKMATE-1-4-in-20-Black-Deck-Bolt-Exterior-Hex-Nut-815006/317954073",
-      "last_seen": "2026-12-16T04:41:11.550322+00:00"
+      "last_seen": "2026-12-16T19:50:01.817706+00:00"
     },
     "204633607": {
       "title": "1/4 in.-20 x 1 in. Zinc Plated Carriage Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-1-in-Zinc-Plated-Carriage-Bolt-800016/204633607",
-      "last_seen": "2026-12-16T04:41:11.550324+00:00"
+      "last_seen": "2026-12-16T19:49:55.893072+00:00"
     },
     "204633118": {
       "title": "5/16 in. Zinc Flat Washer",
       "url": "https://www.homedepot.com/p/5-16-in-Zinc-Flat-Washer-804576/204633118",
-      "last_seen": "2026-12-16T04:41:11.550329+00:00"
+      "last_seen": "2026-12-16T19:49:55.893079+00:00"
     },
     "100120505": {
       "title": "6 in x 2-Gauge 60-penny Bright Steel Smooth Shank Common Nails 1 Each",
       "url": "https://www.homedepot.com/p/Grip-Rite-6-in-x-2-Gauge-60-penny-Bright-Steel-Smooth-Shank-Common-Nails-1-Each-60CE/100120505",
-      "last_seen": "2026-12-16T04:41:11.550326+00:00"
+      "last_seen": "2026-12-16T19:49:55.893075+00:00"
     },
     "317954391": {
       "title": "1/4 in. Black Deck Bolt Exterior Flat Washer",
       "url": "https://www.homedepot.com/p/DECKMATE-1-4-in-Black-Deck-Bolt-Exterior-Flat-Washer-814846/317954391",
-      "last_seen": "2026-12-16T04:41:11.550330+00:00"
+      "last_seen": "2026-12-16T19:50:01.817712+00:00"
     },
     "204632768": {
       "title": "3/16 in. x 1-1/4 in. Zinc-Plated Fender Washer",
       "url": "https://www.homedepot.com/p/Everbilt-3-16-in-x-1-1-4-in-Zinc-Plated-Fender-Washer-804786/204632768",
-      "last_seen": "2026-12-16T04:41:11.550332+00:00"
+      "last_seen": "2026-12-16T19:49:55.893085+00:00"
     },
     "204647880": {
       "title": "5/16 in. Zinc Plated Lock Washer",
       "url": "https://www.homedepot.com/p/Everbilt-5-16-in-Zinc-Plated-Lock-Washer-804846/204647880",
-      "last_seen": "2026-12-16T04:41:11.550334+00:00"
+      "last_seen": "2026-12-16T19:49:55.893088+00:00"
     },
     "204633085": {
       "title": "1/4 in. Galvanized Flat Washer",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-Galvanized-Flat-Washer-804096/204633085",
-      "last_seen": "2026-12-16T04:41:11.550336+00:00"
+      "last_seen": "2026-12-16T19:49:55.893091+00:00"
     },
     "204645530": {
       "title": "5/16 in.-18 x 3/4 in. Zinc Plated Hex Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-5-16-in-18-x-3-4-in-Zinc-Plated-Hex-Bolt-800706/204645530",
-      "last_seen": "2026-12-16T04:41:11.550338+00:00"
+      "last_seen": "2026-12-16T19:49:55.893094+00:00"
     },
     "204633611": {
       "title": "1/4 in.-20 x 1-1/2 in. Zinc Plated Carriage Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-1-1-2-in-Zinc-Plated-Carriage-Bolt-800026/204633611",
-      "last_seen": "2026-12-16T04:41:11.550340+00:00"
+      "last_seen": "2026-12-16T19:49:55.893097+00:00"
     },
     "204633255": {
       "title": "1/4 in.-20 x 1-1/2 in. Zinc Plated Hex Bolt",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-20-x-1-1-2-in-Zinc-Plated-Hex-Bolt-800606/204633255",
-      "last_seen": "2026-12-16T04:41:11.550341+00:00"
+      "last_seen": "2026-12-16T19:49:55.893099+00:00"
     },
     "329671940": {
       "title": "60D 6 in. Timber Tie Nails Hot Dipped Galvanized Each",
       "url": "https://www.homedepot.com/p/Everbilt-60D-6-in-Timber-Tie-Nails-Hot-Dipped-Galvanized-Each-816326/329671940",
-      "last_seen": "2026-12-16T04:41:11.550347+00:00",
+      "last_seen": "2026-12-16T19:49:55.893108+00:00",
       "last_price": 0.33,
-      "last_checked": "2026-12-16T04:42:43.420870+00:00"
+      "last_checked": "2026-12-16T19:50:48.895111+00:00"
     },
     "319874913": {
       "title": "60D 6 in. Timber Tie Nails Hot Dipped Galvanized Each",
       "url": "https://www.homedepot.com/p/Everbilt-60D-6-in-Timber-Tie-Nails-Hot-Dipped-Galvanized-Each-816326/319874913",
-      "last_seen": "2026-12-16T04:41:11.550345+00:00"
+      "last_seen": "2026-12-16T19:49:55.893105+00:00"
     },
     "303480208": {
       "title": "Chrome Ratchet Tie-Down Strap 16 ft. x 1.25 in. 1,000 lbs. (2-Pack)",
@@ -1056,7 +1062,7 @@
     "308035566": {
       "title": "Key Kiosk Bag",
       "url": "https://www.homedepot.com/p/Key-Kiosk-Bag-989473/308035566",
-      "last_seen": "2026-12-16T04:41:11.550349+00:00"
+      "last_seen": "2026-12-16T19:49:55.893111+00:00"
     },
     "321995081": {
       "title": "4 in. W x 1 in. H Clear Medium-Duty Plastic Plant Saucer",
@@ -1068,7 +1074,9 @@
     "335004594": {
       "title": "4 in. W x 1.4 in. H Clear Medium-Duty Plastic Plant Saucer",
       "url": "https://www.homedepot.com/p/Vigoro-4-in-W-x-1-4-in-H-Clear-Medium-Duty-Plastic-Plant-Saucer-BVL040S00C3/335004594",
-      "last_seen": "2026-12-16T04:41:15.339601+00:00"
+      "last_seen": "2026-12-16T04:41:15.339601+00:00",
+      "last_price": 0.47,
+      "last_checked": "2026-12-16T19:51:05.171266+00:00"
     },
     "300512211": {
       "title": "Sunflower Velvet Queen AM Seed",
@@ -1172,23 +1180,17 @@
     "317317653": {
       "title": "4 Count Silver Prime Stakes",
       "url": "https://www.homedepot.com/p/Haute-Decor-4-Count-Silver-Prime-Stakes-PST04001/317317653",
-      "last_seen": "2026-11-17T19:00:10.583372+00:00",
-      "last_price": 14.98,
-      "last_checked": "2026-12-15T07:28:10.186035+00:00"
+      "last_seen": "2026-12-16T19:50:01.817761+00:00"
     },
     "301695234": {
       "title": "60 in. Rudolph 3D LED Bumble",
       "url": "https://www.homedepot.com/p/60-in-Rudolph-3D-LED-Bumble-20340-THD/301695234",
-      "last_seen": "2026-11-17T19:00:10.583375+00:00",
-      "last_price": null,
-      "last_checked": "2026-12-13T01:54:53.015061+00:00"
+      "last_seen": "2026-12-16T19:50:01.817776+00:00"
     },
     "321300822": {
       "title": "RDC Spring 22 Fountain Carton G",
       "url": "https://www.homedepot.com/p/CHG-CLASSIC-HOME-GARDEN-RDC-Spring-22-Fountain-Carton-G-RDC-SP22FNT-G/321300822",
-      "last_seen": "2026-12-16T04:41:15.339653+00:00",
-      "last_price": null,
-      "last_checked": "2026-12-16T04:41:23.618717+00:00"
+      "last_seen": "2026-12-16T19:50:01.817782+00:00"
     },
     "300512218": {
       "title": "Zinnia Classic Mix AM Seed",
@@ -1224,12 +1226,16 @@
     "335786156": {
       "title": "1-1/2 in. x 1-1/2 in. Rubber Square Cut Slip Joint Washer, 100 Pieces",
       "url": "https://www.homedepot.com/p/JONES-STEPHENS-1-1-2-in-x-1-1-2-in-Rubber-Square-Cut-Slip-Joint-Washer-100-Pieces-T79150/335786156",
-      "last_seen": "2026-12-14T01:39:34.294577+00:00"
+      "last_seen": "2026-12-14T01:39:34.294577+00:00",
+      "last_price": 0.32,
+      "last_checked": "2026-12-16T19:51:13.367829+00:00"
     },
     "335786067": {
       "title": "1-1/4\" x 1-1/4\" Rubber Square Cut Slip Joint Washer, 100 pcs.",
       "url": "https://www.homedepot.com/p/JONES-STEPHENS-1-1-4-x-1-1-4-Rubber-Square-Cut-Slip-Joint-Washer-100-pcs-T79125/335786067",
-      "last_seen": "2026-12-14T01:39:34.294582+00:00"
+      "last_seen": "2026-12-14T01:39:34.294582+00:00",
+      "last_price": 0.32,
+      "last_checked": "2026-12-16T19:51:09.443446+00:00"
     },
     "302640616": {
       "title": "19/64 in. O.D. x 1.57 in. Exposed Screw Assist Bar Wood Screw in Chrome (6 per pack)",
@@ -1272,7 +1278,9 @@
     "335786143": {
       "title": "2 in. x 2 in. Rubber Square Cut Slip Joint Washer, 100 Pieces",
       "url": "https://www.homedepot.com/p/JONES-STEPHENS-2-in-x-2-in-Rubber-Square-Cut-Slip-Joint-Washer-100-Pieces-T79200/335786143",
-      "last_seen": "2026-12-14T01:39:34.294603+00:00"
+      "last_seen": "2026-12-14T01:39:34.294603+00:00",
+      "last_price": 0.55,
+      "last_checked": "2026-12-16T19:51:11.321325+00:00"
     },
     "300823610": {
       "title": "1/2 in. Barb Insert Blue Twister Polypropylene x MNPT Adapter Fitting",
@@ -1297,7 +1305,9 @@
     "335704145": {
       "title": "2.50 in. x 2.50 in. Steel Flange",
       "url": "https://www.homedepot.com/p/JONES-STEPHENS-2-50-in-x-2-50-in-Steel-Flange-E01050/335704145",
-      "last_seen": "2026-12-14T01:39:34.294621+00:00"
+      "last_seen": "2026-12-14T01:39:34.294621+00:00",
+      "last_price": 0.6,
+      "last_checked": "2026-12-16T19:51:07.528678+00:00"
     },
     "316930328": {
       "title": "1/2 in. x Close Galvanized Steel Nipple",
@@ -1471,7 +1481,7 @@
     "204645592": {
       "title": "1/4 in. x 1 in. Hex Zinc Plated Lag Screw",
       "url": "https://www.homedepot.com/p/Everbilt-1-4-in-x-1-in-Hex-Zinc-Plated-Lag-Screw-801326/204645592",
-      "last_seen": "2026-12-16T04:41:11.550343+00:00"
+      "last_seen": "2026-12-16T19:49:55.893102+00:00"
     },
     "203362694": {
       "title": "Rotary Tool Carbon Motor Brushes (for 100,200,275,285,300,395,595, and 6000) (Type 4,5, 6)",
@@ -1485,7 +1495,7 @@
       "url": "https://www.homedepot.com/p/DEWALT-MAXFIT-ULTRA-1in-Square-2-Steel-Screwdriving-Bits-2-Pack-DWAF1SQ2-2H/328117372",
       "last_seen": "2026-11-30T23:12:37.307987+00:00",
       "last_price": 4.47,
-      "last_checked": "2026-12-16T04:42:32.820801+00:00"
+      "last_checked": "2026-12-16T19:50:40.568559+00:00"
     },
     "341983414": {
       "title": "7.5 in. Office Scissors",
@@ -1531,7 +1541,7 @@
       "url": "https://www.homedepot.com/p/Wrap-It-Storage-Quick-Straps-12-in-Blaze-Orange-100-BS-12OR/327796022",
       "last_seen": "2026-12-08T21:49:58.985850+00:00",
       "last_price": 0.98,
-      "last_checked": "2026-12-16T04:42:19.261906+00:00"
+      "last_checked": "2026-12-16T19:50:22.762020+00:00"
     },
     "340667505": {
       "title": "Green Reusable Shopping Tote Food Storage Bag",
@@ -1555,14 +1565,16 @@
     "333759540": {
       "title": "POWER TRAIN WAVE 1 KDF Materials",
       "url": "https://www.homedepot.com/p/RYOBI-POWER-TRAIN-WAVE-1-KDF-Materials-RYKDFQ1PTW125/333759540",
-      "last_seen": "2026-12-08T21:49:58.985898+00:00"
+      "last_seen": "2026-12-08T21:49:58.985898+00:00",
+      "last_price": null,
+      "last_checked": "2026-12-16T19:50:57.663540+00:00"
     },
     "327684707": {
       "title": "26 in. W x 30 in. H Rectangular Frameless Recessed or Surface-Mount Bi-View Medicine Cabinet with Mirror",
       "url": "https://www.homedepot.com/p/Glacier-Bay-26-in-W-x-30-in-H-Rectangular-Frameless-Recessed-or-Surface-Mount-Bi-View-Medicine-Cabinet-with-Mirror-83010D/327684707",
       "last_seen": "2026-12-08T21:49:58.985900+00:00",
       "last_price": null,
-      "last_checked": "2026-12-16T04:42:06.876286+00:00"
+      "last_checked": "2026-12-16T19:50:07.980405+00:00"
     },
     "315721570": {
       "title": "Spring Laydown 32 in. Green Canvas Holder Corrugate Kit Displayer For Promo",
@@ -1583,35 +1595,35 @@
       "url": "https://www.homedepot.com/p/Glacier-Bay-20-in-x-30-in-Oval-Frameless-Recessed-or-Surface-Mount-Bathroom-Medicine-Cabinet-with-Beveled-Mirror-24355D/327684785",
       "last_seen": "2026-12-08T21:49:58.985909+00:00",
       "last_price": null,
-      "last_checked": "2026-12-16T04:42:09.222632+00:00"
+      "last_checked": "2026-12-16T19:50:10.567623+00:00"
     },
     "327684787": {
       "title": "22-7/8 in. W. x 27-7/8 in. H Rectangular Framed Surface-Mount White Bathroom Medicine Cabinet with Mirror",
       "url": "https://www.homedepot.com/p/Glacier-Bay-22-7-8-in-W-x-27-7-8-in-H-Rectangular-Framed-Surface-Mount-White-Bathroom-Medicine-Cabinet-with-Mirror-33155D/327684787",
       "last_seen": "2026-12-08T21:49:58.985911+00:00",
       "last_price": null,
-      "last_checked": "2026-12-16T04:42:14.116841+00:00"
+      "last_checked": "2026-12-16T19:50:16.820034+00:00"
     },
     "327684706": {
       "title": "15-1/4 in. W x 26 in. H Rectangular Framed Recessed or Surface-Mount Bathroom Medicine Cabinet with Mirror, White",
       "url": "https://www.homedepot.com/p/Glacier-Bay-15-1-4-in-W-x-26-in-H-Rectangular-Framed-Recessed-or-Surface-Mount-Bathroom-Medicine-Cabinet-with-Mirror-White-33153D/327684706",
       "last_seen": "2026-12-08T21:49:58.985913+00:00",
       "last_price": null,
-      "last_checked": "2026-12-16T04:42:04.349325+00:00"
+      "last_checked": "2026-12-16T19:50:05.402266+00:00"
     },
     "327684786": {
       "title": "15-1/4 in. W x 19-3/8 in. H Rectangular Framed Recessed or Surface-Mount White Bathroom Medicine Cabinet with Mirror",
       "url": "https://www.homedepot.com/p/Glacier-Bay-15-1-4-in-W-x-19-3-8-in-H-Rectangular-Framed-Recessed-or-Surface-Mount-White-Bathroom-Medicine-Cabinet-with-Mirror-33151D/327684786",
       "last_seen": "2026-12-08T21:49:58.985915+00:00",
       "last_price": null,
-      "last_checked": "2026-12-16T04:42:11.566298+00:00"
+      "last_checked": "2026-12-16T19:50:13.069599+00:00"
     },
     "327684788": {
       "title": "24-3/16 in. W x 24 in. H Framed Surface-Mount Tri-View Bathroom Medicine Cabinet with Mirror, White",
       "url": "https://www.homedepot.com/p/Glacier-Bay-24-3-16-in-W-x-24-in-H-Framed-Surface-Mount-Tri-View-Bathroom-Medicine-Cabinet-with-Mirror-White-33157D/327684788",
       "last_seen": "2026-12-08T21:49:58.985917+00:00",
       "last_price": null,
-      "last_checked": "2026-12-16T04:42:16.742571+00:00"
+      "last_checked": "2026-12-16T19:50:20.243726+00:00"
     },
     "327684703": {
       "title": "20 in. W x 26 in. H Rectangular Framed Recessed or Surface-Mount Bathroom Medicine Cabinet with Mirror, White",
@@ -1648,10 +1660,92 @@
       "title": "Snapdragon Dwarf Magic Carpet AM Seed",
       "url": "https://www.homedepot.com/p/Snapdragon-Dwarf-Magic-Carpet-AM-Seed-6472/308485408",
       "last_seen": "2026-12-16T04:41:15.339649+00:00"
+    },
+    "317954241": {
+      "title": "5/16 in. Black Deck Bolt Exterior Flat Washer",
+      "url": "https://www.homedepot.com/p/DECKMATE-5-16-in-Black-Deck-Bolt-Exterior-Flat-Washer-814866/317954241",
+      "last_seen": "2026-12-16T19:50:01.817717+00:00"
+    },
+    "317954240": {
+      "title": "5/16 in. x 1-1/2 in. Black Deck Bolt Exterior Fender Washer",
+      "url": "https://www.homedepot.com/p/DECKMATE-5-16-in-x-1-1-2-in-Black-Deck-Bolt-Exterior-Fender-Washer-814796/317954240",
+      "last_seen": "2026-12-16T19:50:01.817721+00:00"
+    },
+    "317954230": {
+      "title": "1/4 in. x 1-1/2 in. Black Deck Bolt Exterior Fender Washer",
+      "url": "https://www.homedepot.com/p/DECKMATE-1-4-in-x-1-1-2-in-Black-Deck-Bolt-Exterior-Fender-Washer-814766/317954230",
+      "last_seen": "2026-12-16T19:50:01.817725+00:00"
+    },
+    "317954236": {
+      "title": "3/8 in. -16 Black Deck Bolt Exterior Hex Nut",
+      "url": "https://www.homedepot.com/p/DECKMATE-3-8-in-16-Black-Deck-Bolt-Exterior-Hex-Nut-815016/317954236",
+      "last_seen": "2026-12-16T19:50:01.817729+00:00"
+    },
+    "317954389": {
+      "title": "3/8 in. Black Deck Bolt Exterior Flat Washer",
+      "url": "https://www.homedepot.com/p/DECKMATE-3-8-in-Black-Deck-Bolt-Exterior-Flat-Washer-814856/317954389",
+      "last_seen": "2026-12-16T19:50:01.817732+00:00"
+    },
+    "317953895": {
+      "title": "3/8 in. Black Deck Bolt Exterior Split Lock Washer",
+      "url": "https://www.homedepot.com/p/DECKMATE-3-8-in-Black-Deck-Bolt-Exterior-Split-Lock-Washer-815286/317953895",
+      "last_seen": "2026-12-16T19:50:01.817736+00:00"
+    },
+    "317953896": {
+      "title": "5/16 in. -18 Black Deck Bolt Exterior Hex Nut",
+      "url": "https://www.homedepot.com/p/DECKMATE-5-16-in-18-Black-Deck-Bolt-Exterior-Hex-Nut-815026/317953896",
+      "last_seen": "2026-12-16T19:50:01.817741+00:00"
+    },
+    "317954068": {
+      "title": "1/4 in. -20 x 1 in. Black Deck Exterior Carriage Bolt",
+      "url": "https://www.homedepot.com/p/DECKMATE-1-4-in-20-x-1-in-Black-Deck-Exterior-Carriage-Bolt-814646/317954068",
+      "last_seen": "2026-12-16T19:50:01.817744+00:00"
+    },
+    "317954235": {
+      "title": "1/4 in. Black Deck Bolt Exterior Split Lock Washer",
+      "url": "https://www.homedepot.com/p/DECKMATE-1-4-in-Black-Deck-Bolt-Exterior-Split-Lock-Washer-815266/317954235",
+      "last_seen": "2026-12-16T19:50:01.817748+00:00"
+    },
+    "317954081": {
+      "title": "1/2 in. x 1-1/2 in. Black Deck Bolt Exterior Fender Washer",
+      "url": "https://www.homedepot.com/p/DECKMATE-1-2-in-x-1-1-2-in-Black-Deck-Bolt-Exterior-Fender-Washer-814826/317954081",
+      "last_seen": "2026-12-16T19:50:01.817751+00:00"
+    },
+    "317954258": {
+      "title": "1/2 in. Black Deck Bolt Exterior Split Lock Washer",
+      "url": "https://www.homedepot.com/p/DECKMATE-1-2-in-Black-Deck-Bolt-Exterior-Split-Lock-Washer-815256/317954258",
+      "last_seen": "2026-12-16T19:50:01.817755+00:00"
+    },
+    "306619785": {
+      "title": "4 ft. W x 3 ft. H Inflatable Black Cat with Tail Up",
+      "url": "https://www.homedepot.com/p/Home-Accents-Holiday-4-ft-W-x-3-ft-H-Inflatable-Black-Cat-with-Tail-Up-64911X/306619785",
+      "last_seen": "2026-12-16T19:50:01.817758+00:00"
+    },
+    "325808940": {
+      "title": "4 ft. H x 1 ft. W x 3 ft. L LED Lighted Airblown Inflatable Hanging' On Reindeer for Gutter",
+      "url": "https://www.homedepot.com/p/4-ft-H-x-1-ft-W-x-3-ft-L-LED-Lighted-Airblown-Inflatable-Hanging-On-Reindeer-for-Gutter-G-39850/325808940",
+      "last_seen": "2026-12-16T19:50:01.817765+00:00"
+    },
+    "313573627": {
+      "title": "6.5 ft. Tall Life Size Airblown Snowman Scene Inflatable",
+      "url": "https://www.homedepot.com/p/Gemmy-6-5-ft-Tall-Life-Size-Airblown-Snowman-Scene-Inflatable-G-115903/313573627",
+      "last_seen": "2026-12-16T19:50:01.817768+00:00"
+    },
+    "325808936": {
+      "title": "6 ft. H x 3.5 ft. W x 5 ft. L Pre-Lit LED Disney Airblown Mickey and Minnie Scene Christmas Inflatable",
+      "url": "https://www.homedepot.com/p/6-ft-H-x-3-5-ft-W-x-5-ft-L-Pre-Lit-LED-Disney-Airblown-Mickey-and-Minnie-Scene-Christmas-Inflatable-G-115173/325808936",
+      "last_seen": "2026-12-16T19:50:01.817772+00:00"
+    },
+    "337636907": {
+      "title": "10.5 ft. Oogie Boogie Halloween Inflatable",
+      "url": "https://www.homedepot.com/p/Disney-10-5-ft-Oogie-Boogie-Halloween-Inflatable-G-225894/337636907",
+      "last_seen": "2026-12-16T19:50:01.817779+00:00",
+      "last_price": null,
+      "last_checked": "2026-12-16T19:51:23.307811+00:00"
     }
   },
   "alerted": [
     "312695238"
   ],
-  "cursor": 249
+  "cursor": 279
 }
